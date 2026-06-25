@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# Hadoop / Spark temporaires
+*.crc
+metastore_db/
+warehouse/
+
+# OS
+.DS_Store
+Thumbs.db

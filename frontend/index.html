@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Education & Learning Analytics</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside>
+    <h2>EMSI Big Data</h2>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#analytics">Analytics</a>
+    <a href="#risk">Risque abandon</a>
+    <a href="#prediction">Prédiction</a>
+  </aside>
+
+  <main>
+    <section id="dashboard">
+      <h1>Prédiction de réussite des étudiants</h1>
+      <p>Plateforme Big Data basée sur Hadoop, HDFS, MapReduce et Machine Learning.</p>
+      <div class="cards">
+        <div class="card"><span>Total étudiants</span><strong id="total">-</strong></div>
+        <div class="card"><span>Taux réussite</span><strong id="success">-</strong></div>
+        <div class="card"><span>Taux échec</span><strong id="failure">-</strong></div>
+        <div class="card alert"><span>Alertes abandon</span><strong id="alerts">-</strong></div>
+      </div>
+    </section>
+
+    <section id="analytics">
+      <h2>Analyses par département</h2>
+      <canvas id="deptChart"></canvas>
+      <h2>Corrélations</h2>
+      <div id="correlationBox" class="box"></div>
+    </section>
+
+    <section id="risk">
+      <h2>Étudiants à risque élevé</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Nom</th><th>Département</th><th>Présence</th><th>Note</th><th>Risque</th></tr>
+        </thead>
+        <tbody id="riskRows"></tbody>
+      </table>
+    </section>
+
+    <section id="prediction">
+      <h2>Simulation de prédiction</h2>
+      <button onclick="predict()">Prédire un étudiant exemple</button>
+      <pre id="predictionResult"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

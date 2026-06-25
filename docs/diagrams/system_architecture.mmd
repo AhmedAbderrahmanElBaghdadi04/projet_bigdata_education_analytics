@@ -1,0 +1,9 @@
+flowchart TB
+U[Utilisateur / Jury] --> WEB[Frontend HTML CSS JS Chart.js]
+WEB --> API[Backend Flask REST API]
+API --> DB[(CSV / MySQL ou MongoDB)]
+API --> ML[Modèle ML Random Forest]
+DB --> HDFS[HDFS]
+HDFS --> MR[MapReduce Jobs]
+MR --> RES[Résultats analytiques]
+RES --> API

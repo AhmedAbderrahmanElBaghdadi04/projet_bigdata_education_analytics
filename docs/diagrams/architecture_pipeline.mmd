@@ -1,0 +1,18 @@
+flowchart LR
+A[Sources éducatives CSV/API] --> B[HDFS Raw Zone]
+B --> C[MapReduce Job 1: Cleaning]
+C --> D[HDFS Clean Zone]
+D --> E[Job 2: Corrélations]
+D --> F[Job 3: Prédiction Score]
+D --> G[Job 4: Dropout Detection]
+D --> H[Job 5: Clustering]
+D --> I[Job 6: Ranking Analytics]
+E --> J[HDFS Results Zone]
+F --> J
+G --> J
+H --> J
+I --> J
+J --> K[Backend Flask API]
+K --> L[Dashboard Web Chart.js]
+D --> M[ML Random Forest]
+M --> K
